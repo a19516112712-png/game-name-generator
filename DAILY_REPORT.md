@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-11-29
+# Daily SEO Report — 2026-11-30
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-11-29 |
+| Date | 2026-11-30 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 995 |
+| Total Blog Posts | 1000 |
 | Build Status | ✅ SUCCESS |
 
 ## New Keywords
 
-- shadow dominion names
-- shadow dominion naming system
-- D&D demonic legion names
-- arcane circle naming
-- frozen kingdom names gaming
+- infernal house names
+- infernal house naming system
+- D&D dwarven dynasty names
+- dark empire naming
+- storm clan names gaming
 
 ## Quality Checks
 
@@ -30,4 +30,4 @@
 | Build passes | ✅ |
 
 ---
-*Automated by GitHub Actions — 2026-11-29T07:40:41.400Z*
+*Automated by GitHub Actions — 2026-11-30T08:35:48.831Z*
