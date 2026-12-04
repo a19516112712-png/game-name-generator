@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-02
+# Daily SEO Report — 2026-12-04
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-02 |
+| Date | 2026-12-04 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1010 |
-| Build Status | ✅ SUCCESS |
+| Total Blog Posts | 1015 |
+| Build Status | ⚠️ PENDING |
 
 ## New Keywords
 
-- infernal house names
-- infernal house naming system
-- D&D dwarven dynasty names
-- dark empire naming
-- storm clan names gaming
+- crystal empire names
+- crystal empire naming system
+- D&D mystic order names
+- elven guild naming
+- savage horde names gaming
 
 ## Quality Checks
 
@@ -27,7 +27,7 @@
 | Canonical URLs correct | ✅ |
 | JSON-LD Schema valid | ✅ |
 | Sitemap updated | ✅ |
-| Build passes | ✅ |
+| Build passes | ❌ |
 
 ---
-*Automated by GitHub Actions — 2026-12-02T21:51:27.699Z*
+*Automated by GitHub Actions — 2026-12-04T01:13:46.530Z*
