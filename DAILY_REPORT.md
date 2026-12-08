@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-07
+# Daily SEO Report — 2026-12-08
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-07 |
+| Date | 2026-12-08 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1030 |
-| Build Status | ✅ SUCCESS |
+| Total Blog Posts | 1035 |
+| Build Status | ⚠️ PENDING |
 
 ## New Keywords
 
-- vampire court names
-- savage horde naming system
-- D&D celestial faction names
-- angelic realm naming
-- dark empire names gaming
+- arcane circle names
+- arcane circle naming system
+- D&D infernal house names
+- dwarven dynasty naming
+- dragon clan names gaming
 
 ## Quality Checks
 
@@ -27,7 +27,7 @@
 | Canonical URLs correct | ✅ |
 | JSON-LD Schema valid | ✅ |
 | Sitemap updated | ✅ |
-| Build passes | ✅ |
+| Build passes | ❌ |
 
 ---
-*Automated by GitHub Actions — 2026-12-07T08:24:17.157Z*
+*Automated by GitHub Actions — 2026-12-08T11:04:00.279Z*
