@@ -1,7 +1,7 @@
 # Weekly SEO Report
 
-**Week of**: 2026-12-12
-**Generated**: 2026-12-12T14:56:37.613Z
+**Week of**: 2026-12-13
+**Generated**: 2026-12-13T13:36:33.271Z
 
 ---
 
@@ -10,12 +10,12 @@
 | Metric | Value |
 |--------|-------|
 | **Total Pages** | **1,482** |
-| **Total Blogs** | **1055** |
+| **Total Blogs** | **1060** |
 | Generator Pages | 4,500 |
 | Landing Pages | 1,320 |
 | Category Hubs | 10 |
 | Intent Pages | 20 |
-| Blog Posts | 1055 |
+| Blog Posts | 1060 |
 | Growth Limit | ✅ Normal (30/day) |
 
 ## 📈 Weekly Growth
@@ -39,11 +39,11 @@
 
 | Category | Posts |
 |----------|-------|
-| Gaming | 192 |
-| Worldbuilding | 191 |
-| Naming Guides | 191 |
-| D&D Naming | 189 |
-| Fantasy Worldbuilding | 189 |
+| Gaming | 193 |
+| Worldbuilding | 192 |
+| Naming Guides | 192 |
+| D&D Naming | 190 |
+| Fantasy Worldbuilding | 190 |
 | Kingdom Names | 20 |
 | Clan Names | 11 |
 | Guild Names | 11 |
@@ -67,4 +67,4 @@
 | Growth limit active | ⏳ |
 
 ---
-*Automated weekly report — 2026-12-12*
+*Automated weekly report — 2026-12-13*
