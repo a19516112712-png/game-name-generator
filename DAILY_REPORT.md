@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-14
+# Daily SEO Report — 2026-12-15
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-14 |
+| Date | 2026-12-15 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1065 |
+| Total Blog Posts | 1070 |
 | Build Status | ✅ SUCCESS |
 
 ## New Keywords
 
-- storm clan names
-- angelic realm naming system
-- D&D fantasy kingdom names
-- frozen kingdom naming
-- mystic order names gaming
+- dwarven dynasty names
+- dwarven dynasty naming system
+- D&D dark empire names
+- crystal empire naming
+- ancient alliance names gaming
 
 ## Quality Checks
 
@@ -30,4 +30,4 @@
 | Build passes | ✅ |
 
 ---
-*Automated by GitHub Actions — 2026-12-14T14:16:13.144Z*
+*Automated by GitHub Actions — 2026-12-15T19:42:49.344Z*
