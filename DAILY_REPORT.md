@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-17
+# Daily SEO Report — 2026-12-18
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-17 |
+| Date | 2026-12-18 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1080 |
-| Build Status | ✅ SUCCESS |
+| Total Blog Posts | 1085 |
+| Build Status | ⚠️ PENDING |
 
 ## New Keywords
 
-- mystic order names
-- mystic order naming system
-- D&D elven guild names
-- eternal guild naming
-- celestial faction names gaming
+- fantasy kingdom names
+- ancient alliance naming system
+- D&D orcish tribe names
+- savage horde naming
+- infernal house names gaming
 
 ## Quality Checks
 
@@ -27,7 +27,7 @@
 | Canonical URLs correct | ✅ |
 | JSON-LD Schema valid | ✅ |
 | Sitemap updated | ✅ |
-| Build passes | ✅ |
+| Build passes | ❌ |
 
 ---
-*Automated by GitHub Actions — 2026-12-17T06:05:59.549Z*
+*Automated by GitHub Actions — 2026-12-18T05:33:32.068Z*
