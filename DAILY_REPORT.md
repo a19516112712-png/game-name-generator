@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-18
+# Daily SEO Report — 2026-12-19
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-18 |
+| Date | 2026-12-19 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1085 |
+| Total Blog Posts | 1090 |
 | Build Status | ⚠️ PENDING |
 
 ## New Keywords
 
-- fantasy kingdom names
-- ancient alliance naming system
-- D&D orcish tribe names
-- savage horde naming
-- infernal house names gaming
+- shadow dominion names
+- shadow dominion naming system
+- D&D demonic legion names
+- arcane circle naming
+- frozen kingdom names gaming
 
 ## Quality Checks
 
@@ -30,4 +30,4 @@
 | Build passes | ❌ |
 
 ---
-*Automated by GitHub Actions — 2026-12-18T05:33:32.068Z*
+*Automated by GitHub Actions — 2026-12-19T05:21:04.091Z*
