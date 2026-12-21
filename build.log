@@ -9,11 +9,11 @@
 ✅ sitemap-generators-5.xml (900 URLs)
 ✅ sitemap-generators-6.xml (20 URLs)
 ✅ sitemap-landing.xml (903 URLs)
-✅ sitemap-blog.xml (1103 URLs)
+✅ sitemap-blog.xml (1108 URLs)
 ✅ sitemap-static.xml (11 URLs)
 ✅ sitemap.xml (sitemap index with 9 entries)
 
-📊 Total URLs across all sitemaps: 6537
+📊 Total URLs across all sitemaps: 6542
 📁 Files generated in public/:
    sitemap.xml (index)
    sitemap-generators-1.xml
@@ -36,7 +36,7 @@ https://nextjs.org/telemetry
    ▲ Next.js 15.5.19
 
    Creating an optimized production build ...
- ✓ Compiled successfully in 95s
+ ✓ Compiled successfully in 2.2min
    Linting and checking validity of types ...
 
 ./app/generators/page.tsx
@@ -47,11 +47,11 @@ https://nextjs.org/telemetry
 
 info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
    Collecting page data ...
-   Generating static pages (0/7088) ...
-   Generating static pages (1772/7088) 
-   Generating static pages (3544/7088) 
-   Generating static pages (5316/7088) 
- ✓ Generating static pages (7088/7088)
+   Generating static pages (0/7093) ...
+   Generating static pages (1773/7093) 
+   Generating static pages (3546/7093) 
+   Generating static pages (5319/7093) 
+ ✓ Generating static pages (7093/7093)
    Finalizing page optimization ...
    Collecting build traces ...
    Exporting (0/2) ...
@@ -191,7 +191,7 @@ Route (app)                                         Size  First Load JS
 ├   ├ /blog/how-to-create-fantasy-kingdom-names
 ├   ├ /blog/best-guild-name-ideas-for-rpg-games
 ├   ├ /blog/dragon-name-generator-guide
-├   └ [+1092 more paths]
+├   └ [+1097 more paths]
 ├ ● /blog/category/[slug]                        3.93 kB         110 kB
 ├   ├ /blog/category/fantasy
 ├   ├ /blog/category/rpg
@@ -1284,7 +1284,7 @@ Route (app)                                         Size  First Load JS
 ├ ○ /sea-creature-names                          3.93 kB         110 kB
 ├ ○ /sea-monster-names                           3.93 kB         110 kB
 ├ ○ /sea-pirate-names                            3.93 kB         110 kB
-├ ○ /search                                       542 kB         648 kB
+├ ○ /search                                       544 kB         650 kB
 ├ ○ /secret-faction-names                        3.93 kB         110 kB
 ├ ○ /sewer-dungeon-names                         3.93 kB         110 kB
 ├ ○ /shadow-alliance-names                       3.93 kB         110 kB
@@ -1586,7 +1586,7 @@ Route (app)                                         Size  First Load JS
   - sitemap-static.xml
   - sitemap.xml
 
-[IndexNow] sitemap-blog.xml                     1103 total |  1103 for toppicksbase.com
+[IndexNow] sitemap-blog.xml                     1108 total |  1108 for toppicksbase.com
 [IndexNow] sitemap-generators-1.xml              900 total |   900 for toppicksbase.com
 [IndexNow] sitemap-generators-2.xml              900 total |   900 for toppicksbase.com
 [IndexNow] sitemap-generators-3.xml              900 total |   900 for toppicksbase.com
@@ -1597,14 +1597,14 @@ Route (app)                                         Size  First Load JS
 [IndexNow] sitemap-static.xml                     11 total |    11 for toppicksbase.com
 [IndexNow] sitemap.xml                             9 total |     9 for toppicksbase.com
 
-[IndexNow] Total unique URLs to submit: 6544
+[IndexNow] Total unique URLs to submit: 6549
 [IndexNow] Batching into 1 request(s) (max 10000 per batch)
 
-[IndexNow] ✅ Batch 1/1 (6544 URLs) — HTTP 200
+[IndexNow] ✅ Batch 1/1 (6549 URLs) — HTTP 200
 
 ============================================================
 [IndexNow] Submission complete.
 [IndexNow] ✅ Succeeded: 1 batch(es)
 [IndexNow] ⚠️  Failed:    0 batch(es)
-[IndexNow] 📊 URLs sent: 6544
+[IndexNow] 📊 URLs sent: 6549
 ============================================================
