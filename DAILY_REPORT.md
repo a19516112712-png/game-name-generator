@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-24
+# Daily SEO Report — 2026-12-25
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-24 |
+| Date | 2026-12-25 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1115 |
+| Total Blog Posts | 1120 |
 | Build Status | ✅ SUCCESS |
 
 ## New Keywords
 
-- eternal guild names
-- eternal guild naming system
-- D&D shadow dominion names
-- demonic legion naming
-- fantasy kingdom names gaming
+- vampire court names
+- savage horde naming system
+- D&D celestial faction names
+- angelic realm naming
+- dark empire names gaming
 
 ## Quality Checks
 
@@ -30,4 +30,4 @@
 | Build passes | ✅ |
 
 ---
-*Automated by GitHub Actions — 2026-12-24T06:18:29.847Z*
+*Automated by GitHub Actions — 2026-12-25T06:13:54.579Z*
