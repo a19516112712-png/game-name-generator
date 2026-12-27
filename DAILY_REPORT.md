@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-26
+# Daily SEO Report — 2026-12-27
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-26 |
+| Date | 2026-12-27 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1125 |
-| Build Status | ✅ SUCCESS |
+| Total Blog Posts | 1130 |
+| Build Status | ⚠️ PENDING |
 
 ## New Keywords
 
-- arcane circle names
-- arcane circle naming system
-- D&D infernal house names
-- dwarven dynasty naming
-- dragon clan names gaming
+- ancient alliance names
+- fantasy kingdom naming system
+- D&D frozen kingdom names
+- vampire court naming
+- elven guild names gaming
 
 ## Quality Checks
 
@@ -27,7 +27,7 @@
 | Canonical URLs correct | ✅ |
 | JSON-LD Schema valid | ✅ |
 | Sitemap updated | ✅ |
-| Build passes | ✅ |
+| Build passes | ❌ |
 
 ---
-*Automated by GitHub Actions — 2026-12-26T06:07:32.508Z*
+*Automated by GitHub Actions — 2026-12-27T05:54:50.256Z*
