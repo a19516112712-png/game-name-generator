@@ -1,23 +1,23 @@
-# Daily SEO Report — 2026-12-30
+# Daily SEO Report — 2026-12-31
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Date | 2026-12-30 |
+| Date | 2026-12-31 |
 | New Landing Pages | **+0** |
 | New Blog Posts | **+5** |
 | Total App Pages | 1482 |
-| Total Blog Posts | 1145 |
+| Total Blog Posts | 1150 |
 | Build Status | ✅ SUCCESS |
 
 ## New Keywords
 
-- frozen kingdom names
-- orcish tribe naming system
-- D&D savage horde names
-- celestial faction naming
-- dwarven dynasty names gaming
+- demonic legion names
+- demonic legion naming system
+- D&D arcane circle names
+- infernal house naming
+- vampire court names gaming
 
 ## Quality Checks
 
@@ -30,4 +30,4 @@
 | Build passes | ✅ |
 
 ---
-*Automated by GitHub Actions — 2026-12-30T06:39:25.415Z*
+*Automated by GitHub Actions — 2026-12-31T06:30:40.674Z*
